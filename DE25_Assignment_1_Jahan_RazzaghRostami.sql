@@ -1,6 +1,3 @@
--- Döp den här filen till: DE25_Assignment_1_Jahan_RazzaghRostami
--- Placera din kod enligt följande:
---
 -- Formeln är kontrollerad mot exempelraderna i kalkylbladet.
 --   Ålder              = årtalet i körningsmånaden - ManufactureYear
 --   Slutränta          = BaseInterestRate + MarginRate + RiskAdjustment
@@ -12,7 +9,7 @@
 -- EcoCar X1 i maj 2025: 35000 * 11.70 / 100 - 3500 = 595.
 
 -- =============================================================================
--- 1. Saker som behöver köras innan jag skapar ditt jobbsteg:
+-- 1. Databas, tabeller och testdata
 -- =============================================================================
 
 SET NOCOUNT ON;
@@ -238,7 +235,7 @@ CREATE TABLE dbo.CarInformation_Staging (
 GO
 
 -- =============================================================================
--- 2. Ditt jobbsteg (Stored Procedure):
+-- 2. Laddning: dbo.usp_LoadLoanProfitEstimates
 -- =============================================================================
 
 SET ANSI_NULLS ON;
@@ -634,7 +631,7 @@ END;
 GO
 
 -- =============================================================================
--- 3. Ditt SQL Agent-jobb:
+-- 3. SQL Server Agent-jobb
 -- =============================================================================
 
 SET NOCOUNT ON;
